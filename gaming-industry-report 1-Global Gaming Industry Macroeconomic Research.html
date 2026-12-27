@@ -1,0 +1,2301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#10392f">
+  <title>全球游戏行业宏观研究｜2026年12月</title>
+  <meta name="description" content="全球游戏行业宏观研究，2026年12月。">
+  <style>
+:root {
+  --paper: #f4f0e6;
+  --paper-light: #fcfaf4;
+  --ink: #18251f;
+  --body: #2c352f;
+  --muted: #5f6b63;
+  --green: #27584c;
+  --green-dark: #163b31;
+  --green-pale: #e7ede6;
+  --sand: #ece4d4;
+  --serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --sans: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --latin: Georgia, "Times New Roman", serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--body);
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 2;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #cddfd3;
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 4px;
+}
+
+/* ---------- Cover ---------- */
+
+.cover {
+  display: flex;
+  min-height: min(74vh, 720px);
+  flex-direction: column;
+  background: var(--green-dark);
+  color: #faf4e5;
+}
+
+.cover-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  max-width: 1216px;
+  margin: 0 auto;
+  padding: 30px clamp(24px, 4.2vw, 48px) 0;
+}
+
+.wordmark {
+  color: inherit;
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.cover-link {
+  color: rgba(250, 244, 229, 0.78);
+  font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  line-height: 1.6;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.cover-link:hover {
+  color: #ffffff;
+}
+
+.cover-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: 1216px;
+  margin: 0 auto;
+  padding: 42px clamp(24px, 4.2vw, 48px) clamp(58px, 8vw, 96px);
+}
+
+.cover-date {
+  margin: 0 0 24px;
+  color: #c9d8cb;
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  line-height: 1.7;
+}
+
+.cover-title {
+  margin: 0;
+  color: #fff8e8;
+  font-family: var(--serif);
+  font-size: clamp(3.55rem, 7vw, 6.55rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.24;
+}
+
+.cover-title span {
+  display: block;
+}
+
+/* ---------- Reading layout ---------- */
+
+.reading {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 760px);
+  align-items: start;
+  justify-content: center;
+  gap: clamp(52px, 7.5vw, 108px);
+  width: 100%;
+  max-width: 1216px;
+  margin: 0 auto;
+  padding: clamp(62px, 7vw, 96px) clamp(24px, 4.2vw, 48px) clamp(70px, 8vw, 106px);
+}
+
+.desktop-toc {
+  align-self: stretch;
+  min-width: 0;
+}
+
+.toc-sticky {
+  position: sticky;
+  top: 36px;
+  max-height: calc(100vh - 72px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: #b9c5ba transparent;
+  scrollbar-width: thin;
+}
+
+.toc-title {
+  margin: 0 0 17px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+}
+
+.toc-list,
+.toc-list ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.toc-list ol {
+  margin-bottom: 4px;
+}
+
+.toc-link {
+  display: grid;
+  grid-template-columns: 25px minmax(0, 1fr);
+  gap: 6px;
+  padding: 5px 0;
+  color: #58675e;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.6;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.toc-item--top > .toc-link {
+  color: #3a4c41;
+  font-size: 13.5px;
+  font-weight: 500;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.toc-index {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.95;
+}
+
+.toc-item--sub > .toc-link {
+  grid-template-columns: 29px minmax(0, 1fr);
+  gap: 4px;
+  padding: 3px 0 3px 22px;
+  font-size: 12px;
+}
+
+.toc-link:hover {
+  color: var(--ink);
+}
+
+.toc-link.is-active {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.toc-link.is-active .toc-index {
+  color: var(--green);
+}
+
+.inline-toc {
+  display: none;
+  margin-bottom: 54px;
+  padding: 26px 28px 23px;
+  border-radius: 4px;
+  background: var(--green-pale);
+}
+
+.inline-toc .toc-title {
+  margin-bottom: 13px;
+  font-size: 21px;
+}
+
+.reading-main {
+  min-width: 0;
+}
+
+.report-body {
+  min-width: 0;
+}
+
+/* ---------- Article ---------- */
+
+.chapter {
+  scroll-margin-top: 32px;
+}
+
+.chapter + .chapter,
+.appendix {
+  margin-top: clamp(76px, 8vw, 108px);
+}
+
+.chapter-head {
+  margin-bottom: clamp(28px, 3.4vw, 38px);
+}
+
+.chapter-title,
+.appendix-title {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(1.93rem, 3.1vw, 2.58rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.52;
+  text-wrap: pretty;
+}
+
+.chapter-num {
+  margin-right: 0.08em;
+  color: var(--green);
+}
+
+.chapter-content > p {
+  margin: 0 0 1.32em;
+  letter-spacing: 0.012em;
+  line-height: 2.02;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+
+.chapter-content > p:last-child {
+  margin-bottom: 0;
+}
+
+.chapter-content > p.chapter-lead {
+  color: #1d2b23;
+  font-size: 1.045em;
+  line-height: 2.03;
+}
+
+.chapter-content strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.subhead {
+  margin: clamp(50px, 6vw, 70px) 0 23px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(1.48rem, 2.2vw, 1.83rem);
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  line-height: 1.58;
+  scroll-margin-top: 32px;
+  text-wrap: pretty;
+}
+
+.subhead-no {
+  margin-right: 0.48em;
+  color: var(--green);
+  font-family: var(--latin);
+  font-size: 0.88em;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.pullquote {
+  margin: 32px 0 35px;
+  padding: 29px 36px 30px;
+  border-radius: 4px;
+  background: var(--green-pale);
+  color: #1b3a30;
+}
+
+.pullquote p {
+  margin: 0;
+  color: inherit;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.125em;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.008em;
+  line-height: 1.84;
+  text-align: left;
+}
+
+/* ---------- Tables ---------- */
+
+.data-figure {
+  margin: 40px 0 42px;
+  scroll-margin-top: 30px;
+}
+
+.data-caption {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.875rem;
+  font-weight: 400;
+  letter-spacing: 0.015em;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.caption-index {
+  margin-right: 0.25em;
+  color: var(--green);
+  font-weight: 600;
+}
+
+.table-shell {
+  overflow: hidden;
+  border-radius: 5px;
+  background: var(--paper-light);
+}
+
+.table-scroll {
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-color: #9fb2a4 transparent;
+  scrollbar-width: thin;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  color: var(--body);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums lining-nums;
+  line-height: 1.75;
+  text-align: left;
+}
+
+.data-table th {
+  padding: 16px 20px;
+  background: var(--green);
+  color: #fff9ea;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  line-height: 1.65;
+  text-align: left;
+  vertical-align: bottom;
+}
+
+.data-table td {
+  padding: 16px 20px;
+  background: var(--paper-light);
+  color: var(--body);
+  vertical-align: top;
+}
+
+.data-table tbody tr:nth-child(even) td {
+  background: #eef2eb;
+}
+
+.data-table td:first-child {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.data-table tbody tr.is-total td {
+  background: #dde9e0;
+  color: #19392f;
+  font-weight: 600;
+}
+
+.data-table tbody tr.is-total td:first-child {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.chapter-content > p.table-note {
+  margin: -15px 0 39px;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.01em;
+  line-height: 1.9;
+  text-align: left;
+}
+
+/* ---------- Note and appendix ---------- */
+
+.method-note {
+  margin-top: clamp(56px, 6.5vw, 78px);
+  padding: 24px 27px;
+  border-radius: 4px;
+  background: var(--sand);
+  color: #59645b;
+  font-family: var(--sans);
+  font-size: 0.89rem;
+  letter-spacing: 0.01em;
+  line-height: 1.92;
+}
+
+.method-note p {
+  margin: 0;
+}
+
+.method-note strong {
+  color: #304139;
+  font-weight: 700;
+}
+
+.appendix {
+  scroll-margin-top: 32px;
+}
+
+.appendix-head {
+  margin-bottom: 26px;
+}
+
+.references {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.reference {
+  display: grid;
+  grid-template-columns: 43px minmax(0, 1fr);
+  gap: 7px;
+  align-items: start;
+  padding: 15px 0;
+  color: #455248;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  letter-spacing: 0.012em;
+  line-height: 1.95;
+}
+
+.reference:first-child {
+  padding-top: 5px;
+}
+
+.ref-num {
+  padding-top: 1px;
+  color: var(--green);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 2.07;
+  white-space: nowrap;
+}
+
+.ref-body {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ref-body a {
+  color: var(--green);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  transition: color 0.2s ease;
+}
+
+.ref-body a:hover {
+  color: var(--ink);
+}
+
+.report-end {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 22px 32px;
+  margin-top: clamp(64px, 7vw, 88px);
+}
+
+.report-end-title {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.7;
+}
+
+.report-end-meta {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  line-height: 1.7;
+}
+
+.end-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 25px;
+  font-family: var(--sans);
+  font-size: 0.81rem;
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+.end-link {
+  color: var(--green);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.end-link:hover {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+/* ================================================================
+   Reader edition — cover, standalone contents and appendix pages,
+   true tables at every viewport, and document controls.
+   ================================================================ */
+
+:root {
+  --canvas: #e8e0d1;
+  --paper: #faf6ec;
+  --paper-light: #fffdf8;
+  --ink: #13251f;
+  --body: #29372f;
+  --muted: #5e6b62;
+  --green: #1c5749;
+  --green-dark: #10392f;
+  --green-deep: #0a2923;
+  --green-pale: #e3ede7;
+  --sand: #f0e7d4;
+  --gold: #c6a15a;
+  --gold-dark: #8c672b;
+  --gold-pale: #f3e8ce;
+  --toolbar-height: 60px;
+}
+
+html {
+  font-size: 16px;
+  scroll-padding-top: 0;
+}
+
+body.report-page {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at 8% 4%, rgba(201, 165, 96, 0.13), transparent 29%),
+    var(--canvas);
+  color: var(--body);
+  font-size: 1.125rem;
+  line-height: 2.02;
+}
+
+body.report-page ::selection {
+  background: #d9e6dd;
+  color: var(--ink);
+}
+
+/* ---------- Sticky reader controls ---------- */
+
+.reader-toolbar {
+  position: sticky;
+  z-index: 60;
+  top: 0;
+  background: rgba(12, 48, 40, 0.97);
+  box-shadow: 0 14px 36px -24px rgba(3, 25, 19, 0.9);
+  color: #fbf4e5;
+  -webkit-backdrop-filter: blur(14px) saturate(120%);
+  backdrop-filter: blur(14px) saturate(120%);
+}
+
+.toolbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  width: 100%;
+  max-width: 1280px;
+  min-height: var(--toolbar-height);
+  margin: 0 auto;
+  padding: 0 clamp(16px, 3.4vw, 40px);
+}
+
+.toolbar-wordmark {
+  color: #fbf4e5;
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.toolbar-wordmark:hover {
+  color: #e4c784;
+}
+
+.toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.tool-button {
+  appearance: none;
+  margin: 0;
+  padding: 10px 11px;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: #f5edde;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+}
+
+.tool-button:hover {
+  background: rgba(255, 244, 219, 0.12);
+  color: #fffaf0;
+}
+
+.tool-button:active {
+  background: rgba(255, 244, 219, 0.18);
+}
+
+.tool-button:focus-visible {
+  outline: 2px solid #e6ca8c;
+  outline-offset: -1px;
+}
+
+.tool-button:disabled {
+  background: transparent;
+  cursor: default;
+  opacity: 0.34;
+}
+
+.tool-button--font {
+  padding: 8px 8px;
+  font-family: var(--latin);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.size-options {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+.size-option {
+  min-width: 30px;
+  padding: 9px 8px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.size-option[aria-pressed="true"] {
+  background: #ecdba9;
+  color: #123b31;
+  font-weight: 600;
+}
+
+.size-option[aria-pressed="true"]:hover {
+  background: #f2e5bc;
+  color: #123b31;
+}
+
+/* ---------- Cover ---------- */
+
+.cover {
+  min-height: min(87vh, 820px);
+  background:
+    radial-gradient(95% 85% at 88% 8%, rgba(212, 174, 100, 0.21), transparent 54%),
+    linear-gradient(138deg, #0b2b24 0%, #16493b 55%, #0d3029 100%);
+  color: #fff8e9;
+}
+
+.cover-body {
+  max-width: 1160px;
+  padding: 48px clamp(26px, 5vw, 68px) clamp(76px, 8vw, 112px);
+}
+
+.cover-date {
+  margin-bottom: 30px;
+  color: #dec58c;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+}
+
+.cover-title {
+  color: #fff9e9;
+  font-size: clamp(57px, 7.4vw, 111px);
+  font-weight: 700;
+  letter-spacing: 0.018em;
+  line-height: 1.24;
+  text-wrap: balance;
+}
+
+.cover-title span:last-child {
+  color: #dfc07d;
+}
+
+/* ---------- Paper-like report pages ---------- */
+
+.report-flow {
+  display: block;
+}
+
+.sheet {
+  width: min(calc(100% - 48px), 1060px);
+  margin-right: auto;
+  margin-left: auto;
+  border-radius: 2px;
+  background: var(--paper-light);
+  box-shadow:
+    0 42px 90px -52px rgba(15, 40, 31, 0.58),
+    0 14px 32px -26px rgba(15, 40, 31, 0.34);
+}
+
+.toc-page {
+  margin-top: clamp(40px, 6vw, 72px);
+  padding: clamp(50px, 6vw, 80px) clamp(34px, 9.5vw, 132px) clamp(58px, 7vw, 92px);
+  scroll-margin-top: calc(var(--toolbar-height) + 26px);
+}
+
+.toc-page-title {
+  margin: 0 0 clamp(28px, 3.6vw, 44px);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(2.35rem, 4.2vw, 3.35rem);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.32;
+}
+
+/* Full chapter titles from the Word document — no tiny sidebar abbreviations. */
+.report-contents {
+  font-family: var(--serif);
+}
+
+.contents-list,
+.contents-sublist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contents-entry--chapter {
+  margin-top: 14px;
+}
+
+.contents-entry--chapter:first-child {
+  margin-top: 0;
+}
+
+.contents-link {
+  display: flex;
+  align-items: baseline;
+  gap: 0.48em;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contents-link:hover {
+  color: var(--green);
+}
+
+.contents-number {
+  flex: none;
+  color: var(--gold-dark);
+}
+
+.contents-text {
+  min-width: 0;
+}
+
+.contents-entry--chapter > .contents-link,
+.contents-entry--appendix > .contents-link {
+  font-size: 1.38rem;
+  font-weight: 700;
+  letter-spacing: 0.012em;
+  line-height: 1.68;
+}
+
+.contents-sublist {
+  margin: 4px 0 16px;
+  padding-left: 3.02em;
+}
+
+.contents-subitem > .contents-link {
+  padding: 3px 0;
+  color: #3f5248;
+  font-size: 1.15rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.78;
+}
+
+.contents-subitem .contents-number {
+  color: var(--gold-dark);
+  font-family: var(--latin);
+  font-size: 0.9em;
+  font-weight: 400;
+}
+
+.contents-entry--appendix {
+  margin-top: 20px;
+}
+
+.document-page {
+  margin-top: clamp(44px, 6vw, 74px);
+  padding: clamp(58px, 7vw, 96px) clamp(32px, 6.6vw, 104px) clamp(68px, 8vw, 104px);
+}
+
+.document-page .report-body {
+  width: 100%;
+  max-width: 790px;
+  margin: 0 auto;
+}
+
+.chapter-title,
+.appendix-title {
+  font-size: 2.15rem;
+  text-wrap: balance;
+}
+
+.chapter-num::after {
+  content: "\2060";
+}
+
+.subhead {
+  font-size: 1.83rem;
+}
+
+.appendix-page {
+  margin-top: clamp(44px, 6vw, 74px);
+  margin-bottom: clamp(62px, 8vw, 104px);
+  padding: clamp(58px, 7vw, 96px) clamp(32px, 6.6vw, 104px) clamp(62px, 7.5vw, 96px);
+  scroll-margin-top: calc(var(--toolbar-height) + 26px);
+}
+
+.appendix-page .appendix-head,
+.appendix-page .references {
+  width: 100%;
+  max-width: 790px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.chapter,
+.subhead {
+  scroll-margin-top: calc(var(--toolbar-height) + 28px);
+}
+
+.chapter-num,
+.subhead-no {
+  color: var(--gold-dark);
+}
+
+.chapter-content strong {
+  color: var(--ink);
+}
+
+.chapter-content > p.chapter-lead {
+  color: #182a21;
+}
+
+.subhead-no {
+  font-family: var(--latin);
+}
+
+.pullquote {
+  background:
+    radial-gradient(95% 140% at 100% 0%, rgba(197, 158, 87, 0.18), transparent 50%),
+    linear-gradient(135deg, #123e34 0%, #0c3028 100%);
+  box-shadow: 0 30px 65px -38px rgba(8, 34, 27, 0.68);
+  color: #f7f0dc;
+}
+
+.pullquote p {
+  color: #f7f0dc;
+}
+
+.data-table {
+  min-width: 47.5rem;
+}
+
+.data-caption {
+  color: var(--muted);
+  font-size: 0.865rem;
+  line-height: 1.82;
+}
+
+.data-caption .caption-index {
+  color: var(--gold-dark);
+}
+
+.table-shell {
+  border-radius: 5px;
+  background: var(--paper-light);
+  box-shadow: 0 26px 52px -42px rgba(15, 40, 31, 0.52);
+}
+
+.table-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.data-table {
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums lining-nums;
+  line-height: 1.75;
+}
+
+.data-table th {
+  padding: 17px 20px;
+  background: linear-gradient(135deg, #0f3a30 0%, #1b5548 100%);
+  color: #f8ebd0;
+  font-weight: 500;
+  letter-spacing: 0.045em;
+  vertical-align: bottom;
+}
+
+.data-table td {
+  padding: 16px 20px;
+  background: var(--paper-light);
+  color: var(--body);
+  vertical-align: top;
+}
+
+.data-table td:not(:first-child) {
+  white-space: nowrap;
+}
+
+.data-table tbody tr:nth-child(even) td {
+  background: #f3f0e5;
+}
+
+.data-table tbody tr.is-total td {
+  background: #e6eee5;
+  color: #163a30;
+  font-weight: 600;
+}
+
+.data-table tbody tr.is-total td:first-child {
+  color: var(--green);
+}
+
+.chapter-content > p.table-note {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.855rem;
+  line-height: 1.9;
+}
+
+.method-note {
+  background: var(--gold-pale);
+  color: #5d5645;
+}
+
+.method-note strong {
+  color: #3e392c;
+}
+
+.appendix-title {
+  color: var(--ink);
+}
+
+.reference {
+  color: #455248;
+}
+
+.ref-num {
+  color: var(--gold-dark);
+}
+
+.ref-body a {
+  color: var(--green);
+  text-decoration-color: rgba(140, 103, 43, 0.55);
+  text-decoration-thickness: 1px;
+}
+
+.ref-body a:hover {
+  color: var(--gold-dark);
+}
+
+/* ---------- Contents dialog ---------- */
+
+.toc-dialog {
+  width: min(740px, calc(100vw - 32px));
+  max-height: min(85vh, 800px);
+  margin: auto;
+  padding: 0;
+  overflow-y: auto;
+  border: 0;
+  border-radius: 6px;
+  background: var(--paper-light);
+  box-shadow: 0 55px 130px -28px rgba(3, 28, 21, 0.72);
+  color: var(--body);
+  overscroll-behavior: contain;
+}
+
+.toc-dialog::backdrop {
+  background: rgba(6, 29, 23, 0.62);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+
+.toc-dialog[open] {
+  animation: toc-dialog-in 0.24s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.toc-dialog-head {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px 36px 15px;
+  background: var(--paper-light);
+}
+
+.toc-dialog-title {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.35;
+}
+
+.toc-close {
+  appearance: none;
+  flex: none;
+  margin: 0;
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 3px;
+  background: var(--green-pale);
+  color: var(--green-dark);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.toc-close:hover {
+  background: var(--green-dark);
+  color: #fff8e8;
+}
+
+.toc-dialog .report-contents {
+  padding: 10px 36px 38px;
+}
+
+.toc-dialog .contents-entry--chapter > .contents-link,
+.toc-dialog .contents-entry--appendix > .contents-link {
+  font-size: 1.19rem;
+}
+
+.toc-dialog .contents-subitem > .contents-link {
+  font-size: 1.04rem;
+}
+
+@keyframes toc-dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ---------- Narrow screens: pages stay pages; tables stay tables ---------- */
+
+@media (max-width: 820px) {
+  .cover {
+    min-height: min(79vh, 660px);
+  }
+
+  .cover-body {
+    padding: 36px 26px 58px;
+  }
+
+  .cover-date {
+    margin-bottom: 20px;
+    font-size: 12.5px;
+    letter-spacing: 0.16em;
+  }
+
+  .cover-title {
+    font-size: clamp(48.5px, 14vw, 65px);
+    line-height: 1.27;
+  }
+
+  .sheet {
+    width: calc(100% - 24px);
+  }
+
+  .toc-page {
+    margin-top: 24px;
+    padding: 48px 25px 56px;
+  }
+
+  .toc-page-title {
+    margin-bottom: 27px;
+    font-size: clamp(2.15rem, 10vw, 2.7rem);
+  }
+
+  .contents-entry--chapter > .contents-link,
+  .contents-entry--appendix > .contents-link {
+    font-size: clamp(1.12rem, 4.8vw, 1.27rem);
+    line-height: 1.65;
+  }
+
+  .contents-sublist {
+    margin: 4px 0 15px;
+    padding-left: 2.94em;
+  }
+
+  .contents-subitem > .contents-link {
+    padding: 4px 0;
+    font-size: clamp(1rem, 4.15vw, 1.09rem);
+    line-height: 1.72;
+  }
+
+  .contents-entry--appendix {
+    margin-top: 18px;
+  }
+
+  .document-page,
+  .appendix-page {
+    margin-top: 24px;
+    padding: 47px 22px 58px;
+  }
+
+  .appendix-page {
+    margin-bottom: 40px;
+    padding-bottom: 50px;
+  }
+
+  .document-page .report-body {
+    max-width: none;
+  }
+
+  .chapter-title,
+  .appendix-title {
+    font-size: clamp(1.62rem, 6.6vw, 1.93rem);
+    line-height: 1.56;
+  }
+
+  .chapter-content > p {
+    line-height: 1.98;
+    text-align: left;
+  }
+
+  .chapter-content > p.chapter-lead {
+    font-size: 1.025em;
+    line-height: 1.98;
+  }
+
+  .subhead {
+    margin-top: 46px;
+    margin-bottom: 20px;
+    font-size: clamp(1.36rem, 5.4vw, 1.55rem);
+    line-height: 1.6;
+  }
+
+  .pullquote {
+    margin: 28px 0 30px;
+    padding: 24px 23px 25px;
+  }
+
+  .pullquote p {
+    font-size: 1.025em;
+    line-height: 1.82;
+  }
+
+  .method-note {
+    margin-top: 52px;
+    padding: 20px 18px;
+    font-size: 0.855rem;
+    line-height: 1.9;
+  }
+
+  .data-figure {
+    margin: 36px 0 37px;
+  }
+
+  .data-caption {
+    margin-bottom: 13px;
+    font-size: 0.81rem;
+    line-height: 1.77;
+  }
+
+  .reference {
+    grid-template-columns: 37px minmax(0, 1fr);
+    gap: 4px;
+    padding: 13px 0;
+    font-size: 0.85rem;
+    line-height: 1.92;
+  }
+
+  .ref-num {
+    font-size: 0.82rem;
+    line-height: 1.99;
+  }
+
+  .toc-dialog-head {
+    padding: 24px 24px 13px;
+  }
+
+  .toc-dialog-title {
+    font-size: 1.8rem;
+  }
+
+  .toc-dialog .report-contents {
+    padding: 8px 24px 32px;
+  }
+
+  .toc-dialog .contents-entry--chapter > .contents-link,
+  .toc-dialog .contents-entry--appendix > .contents-link {
+    font-size: clamp(1.08rem, 4.6vw, 1.22rem);
+  }
+
+  .toc-dialog .contents-subitem > .contents-link {
+    font-size: clamp(0.98rem, 4vw, 1.06rem);
+  }
+}
+
+@media (max-width: 620px) {
+  .toolbar-inner {
+    gap: 8px;
+    padding: 0 10px 0 14px;
+  }
+
+  .toolbar-wordmark {
+    font-size: 16px;
+    letter-spacing: 0.08em;
+  }
+
+  .toolbar-actions {
+    gap: 0;
+  }
+
+  .tool-button {
+    padding: 10px 8px;
+    font-size: 12.5px;
+  }
+
+  .tool-button--font {
+    padding: 8px 7px;
+    font-size: 14px;
+  }
+
+  .size-option {
+    min-width: 28px;
+    padding: 9px 7px;
+    font-size: 12.5px;
+  }
+}
+
+@media (max-width: 370px) {
+  .cover-title {
+    font-size: clamp(43px, 13.8vw, 52px);
+  }
+
+  .toolbar-wordmark {
+    display: none;
+  }
+
+  .toolbar-inner {
+    justify-content: center;
+    padding: 0 8px;
+  }
+
+  .toolbar-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .toc-page {
+    padding-right: 21px;
+    padding-left: 21px;
+  }
+
+  .contents-sublist {
+    padding-left: 2.82em;
+  }
+
+  .document-page,
+  .appendix-page {
+    padding-right: 19px;
+    padding-left: 19px;
+  }
+
+  .toc-dialog-head {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .toc-dialog .report-contents {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toc-dialog[open] {
+    animation: none;
+  }
+}
+
+/* ---------- Print / Save as PDF ---------- */
+
+@media print {
+  @page {
+    size: A4;
+    margin: 17mm 16mm 18mm;
+  }
+
+  html {
+    font-size: 16px !important;
+    scroll-padding-top: 0 !important;
+  }
+
+  body.report-page {
+    overflow: visible;
+    background: #ffffff;
+    color: #1a1a1a;
+    font-size: 10.5pt;
+    line-height: 1.8;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .reader-toolbar,
+  .toc-dialog {
+    display: none !important;
+  }
+
+  .report-flow {
+    display: block;
+  }
+
+  .cover {
+    display: flex;
+    min-height: 252mm;
+    break-after: page;
+    page-break-after: always;
+    align-items: center;
+    background:
+      radial-gradient(95% 85% at 88% 8%, rgba(212, 174, 100, 0.21), transparent 54%),
+      linear-gradient(138deg, #0b2b24 0%, #16493b 55%, #0d3029 100%) !important;
+    color: #fff8e9 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .cover-body {
+    max-width: none;
+    padding: 12mm 10mm 24mm;
+  }
+
+  .cover-date {
+    margin-bottom: 8mm;
+    color: #dec58c;
+    font-size: 11pt;
+  }
+
+  .cover-title {
+    color: #fff9e9;
+    font-size: 38pt;
+    line-height: 1.25;
+  }
+
+  .cover-title span:last-child {
+    color: #dfc07d;
+  }
+
+  .sheet {
+    width: auto;
+    margin: 0;
+    border-radius: 0;
+    background: #ffffff;
+    box-shadow: none;
+  }
+
+  .toc-page {
+    min-height: 252mm;
+    margin: 0;
+    padding: 8mm 7mm 10mm;
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .toc-page-title {
+    margin-bottom: 10mm;
+    color: #13251f;
+    font-size: 26pt;
+  }
+
+  .contents-entry--chapter {
+    margin-top: 4.1mm;
+  }
+
+  .contents-entry--chapter > .contents-link,
+  .contents-entry--appendix > .contents-link {
+    font-size: 12.2pt;
+    line-height: 1.55;
+  }
+
+  .contents-sublist {
+    margin: 1mm 0 2.6mm;
+  }
+
+  .contents-subitem > .contents-link {
+    padding: 0.6mm 0;
+    font-size: 10.4pt;
+    line-height: 1.6;
+  }
+
+  .contents-entry--appendix {
+    margin-top: 5mm;
+  }
+
+  .document-page {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+  }
+
+  .document-page .report-body,
+  .appendix-page .appendix-head,
+  .appendix-page .references {
+    max-width: none;
+  }
+
+  .chapter + .chapter {
+    margin-top: 9mm;
+  }
+
+  .chapter-head {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .chapter-title,
+  .appendix-title {
+    font-size: 20pt;
+    line-height: 1.5;
+  }
+
+  .chapter-content > p {
+    margin-bottom: 0.8em;
+    line-height: 1.8;
+  }
+
+  .chapter-content > p.chapter-lead {
+    font-size: 1em;
+    line-height: 1.8;
+  }
+
+  .subhead {
+    margin-top: 6mm;
+    margin-bottom: 3mm;
+    font-size: 14pt;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .pullquote {
+    margin: 5mm 0;
+    padding: 5mm 6mm;
+    background: #edf2ec !important;
+    box-shadow: none;
+    color: #183b31 !important;
+  }
+
+  .pullquote p {
+    color: #183b31 !important;
+    font-size: 10.5pt;
+  }
+
+  .data-figure,
+  .pullquote,
+  .method-note,
+  .reference {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .data-figure {
+    margin: 5mm 0;
+  }
+
+  .data-caption {
+    margin-bottom: 2.5mm;
+    font-size: 8.8pt;
+  }
+
+  .table-shell {
+    overflow: hidden;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .table-scroll {
+    overflow: visible;
+  }
+
+  .data-table {
+    min-width: 0;
+    font-size: 8.8pt;
+  }
+
+  .data-table th,
+  .data-table td {
+    padding: 2.2mm 2.4mm;
+  }
+
+  .data-table tr {
+    break-inside: avoid;
+  }
+
+  .chapter-content > p.table-note {
+    margin: -2mm 0 5mm;
+    font-size: 8pt;
+    line-height: 1.65;
+  }
+
+  .method-note {
+    margin-top: 6mm;
+    padding: 4mm 4.5mm;
+    background: #f0edf0;
+    color: #424242 !important;
+    font-size: 8.6pt;
+    line-height: 1.75;
+  }
+
+  .appendix-page {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .appendix-head {
+    margin-bottom: 5mm;
+  }
+
+  .references {
+    margin: 0;
+  }
+
+  .reference {
+    grid-template-columns: 8mm minmax(0, 1fr);
+    gap: 1mm;
+    padding: 2.1mm 0;
+    font-size: 8.25pt;
+    line-height: 1.63;
+  }
+
+  .reference:first-child {
+    padding-top: 0;
+  }
+
+  .ref-num {
+    font-size: 7.9pt;
+    line-height: 1.7;
+  }
+
+  .ref-body a {
+    color: #1d1d1d;
+    text-decoration: none;
+  }
+}
+
+html {
+  scroll-behavior: auto;
+}
+</style>
+</head>
+<body class="report-page" id="top">
+  <header class="reader-toolbar">
+  <div class="toolbar-inner">
+    <a class="toolbar-wordmark" href="index.html">研究作品集</a>
+    <div class="toolbar-actions">
+      <button class="tool-button" type="button" id="toc-toggle" aria-haspopup="dialog" aria-controls="toc-dialog" aria-expanded="false">目录</button>
+      <div class="size-options" role="group" aria-label="字号">
+        <button class="tool-button size-option" type="button" data-size="small" aria-label="小号字" aria-pressed="false">小</button>
+        <button class="tool-button size-option is-active" type="button" data-size="medium" aria-label="中号字" aria-pressed="true">中</button>
+        <button class="tool-button size-option" type="button" data-size="large" aria-label="大号字" aria-pressed="false">大</button>
+      </div>
+      <button class="tool-button" type="button" id="save-as" title="将当前报告另存为 HTML 文件">另存为</button>
+      <button class="tool-button" type="button" id="print-report" title="打印当前报告">打印</button>
+    </div>
+  </div>
+</header>
+<main id="main-content" class="report-flow"><header class="cover">
+    
+    <div class="cover-body">
+      <p class="cover-date">2026年12月</p>
+      <h1 class="cover-title" id="report-title"><span>全球游戏行业</span><span>宏观研究</span></h1>
+    </div>
+  </header>
+
+  <section class="toc-page sheet" id="toc-page" aria-labelledby="toc-page-title">
+  <h2 class="toc-page-title" id="toc-page-title">目录</h2>
+<nav class="report-contents" aria-label="报告目录">
+  <ol class="contents-list">
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-01"><span class="contents-number">一、</span><span class="contents-text">核心判断：从“增量红利”到“存量经营”，全球游戏增长公式正在改写</span></a>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-02"><span class="contents-number">二、</span><span class="contents-text">全球市场总量：不只是回暖，而是总量中枢的完整跃迁</span></a>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-03"><span class="contents-number">三、</span><span class="contents-text">区域结构：中美双核与增长极向新兴市场迁移</span></a>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-04"><span class="contents-number">四、</span><span class="contents-text">中国市场：总量见顶之后的“价值型扩容”</span></a>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-05"><span class="contents-number">五、</span><span class="contents-text">谁在贡献增量：国内基本盘、出海与定价权</span></a>
+      <ol class="contents-sublist">
+        <li class="contents-subitem"><a class="contents-link" href="#section-5-1"><span class="contents-number">5.1</span><span class="contents-text">国内增量：移动仍是绝对主力，小程序提速</span></a></li>
+        <li class="contents-subitem"><a class="contents-link" href="#section-5-2"><span class="contents-number">5.2</span><span class="contents-text">出海：从“可选增量”变为“第二主场”</span></a></li>
+        <li class="contents-subitem"><a class="contents-link" href="#section-5-3"><span class="contents-number">5.3</span><span class="contents-text">头部内容的定价权回归</span></a></li>
+        <li class="contents-subitem"><a class="contents-link" href="#section-5-4"><span class="contents-number">5.4</span><span class="contents-text">国际比较：三种增长范式的分化</span></a></li>
+      </ol>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-06"><span class="contents-number">六、</span><span class="contents-text">政策与技术环境：版号常态化与AI变量</span></a>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-07"><span class="contents-number">七、</span><span class="contents-text">增长测算：ARPU、用户渗透与收入版图</span></a>
+      <ol class="contents-sublist">
+        <li class="contents-subitem"><a class="contents-link" href="#section-7-1"><span class="contents-number">7.1</span><span class="contents-text">付费深度：中国游戏用户ARPU测算</span></a></li>
+        <li class="contents-subitem"><a class="contents-link" href="#section-7-2"><span class="contents-number">7.2</span><span class="contents-text">用户天花板：游戏渗透率测算</span></a></li>
+        <li class="contents-subitem"><a class="contents-link" href="#section-7-3"><span class="contents-number">7.3</span><span class="contents-text">国内外口径对照与收入版图：中国厂商全球规模测算</span></a></li>
+      </ol>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-08"><span class="contents-number">八、</span><span class="contents-text">游戏行业未来发展趋势：存量经营、AI与全球化推动的行业重构</span></a>
+    </li>
+    <li class="contents-entry contents-entry--appendix">
+      <a class="contents-link" href="#appendix"><span class="contents-text">附录：参考来源</span></a>
+    </li>
+  </ol>
+</nav>
+</section>
+<div class="document-page sheet"><article class="report-body" aria-label="全球游戏行业宏观研究正文">
+        <section class="chapter" id="chapter-01" data-toc-section aria-labelledby="chapter-01-title">
+          <header class="chapter-head">
+            
+            <div class="chapter-heading">
+              
+              <h2 class="chapter-title" id="chapter-01-title"><span class="chapter-num">一、</span>核心判断：从“增量红利”到“存量经营”，全球游戏增长公式正在改写</h2>
+            </div>
+          </header>
+          <div class="chapter-content">
+            <p class="chapter-lead">2025年被视为全球游戏行业增长逻辑切换的分水岭：过去十余年驱动增长的“增量用户红利×付费渗透率×单人变现（ARPU）”引擎，其边际效力正在减弱，行业正由Newzoo所称的“规模驱动”转向“价值驱动”，增长重心落到留存、内容供给与长线经营上。目前，支撑旧范式的两大前提，一是智能手机的终端普及，二是新兴市场的网络及人口红利，两者可挖掘空间已趋于见顶。据Newzoo《Global Games Market Report 2025》口径，全球玩家规模约达36亿；玩家占联网人口比例已明显走平，真实发生的是“增速结构倒挂”，即2025年玩家增长4.4%、收入增长3.4%，而付费玩家增长4.9%，移动端更是下载量下滑、收入仍增10.7%，增量拉新不再能撑起增长。行业增长从“拉新扩容”转向“存量深耕”，<strong>增量改由四件事创造：深化既有用户的付费深度、延长长线产品生命周期、跨端经营扩大单客价值、发展D2C等自有渠道以改善收入结构与收入留存。</strong></p>
+            <p>这一切换最直观的佐证，来自研究机构对同一统计年度预测的连续上修。Newzoo在2025年9月给出的全年预测是1888亿美元、同比增长3.4%；九个月后其公布的2025年终值跳升至2016亿美元、同比增长9.1%，2026年8月其进一步给出2026年2139亿美元、增长6.1%的预测。一家头部研究机构在十二个月内把同一年度的行业规模预测上调了6.8%，且方向是“市场比想象的好”，这在近十年中并不多见，其说明疫情后的需求回调已经结束，行业的需求韧性被系统性低估了。</p>
+            <p>上述变化指向三个结构性结论。<strong>其一，行业没有衰退，而是进入低波动、高分化的成熟期。</strong>总量保持温和增长，但增长的内部结构剧烈重组：2025年PC收入增长12%、移动端增长10.7%，主机仅增长2.8%，平台之间的分化已经十分明显。<strong>其二，增长的地理重心继续东移，中国与美国构成全球双核，但驱动逻辑截然不同。</strong>中国靠存量精细化运营与小程序游戏生态，在2025年里，小程序游戏收入535.35亿元、同比增长34.39%，占国内市场约15%，贡献全年市场增量的过半；美国靠头部内容的定价权，如2026年，GTA6标准版以79.99美元定价，首发日零售额37.9亿美元，创娱乐产品首发纪录。<strong>其三，竞争正从“做出一款好游戏”转向“构建一套可持续的内容经营系统”。</strong>供给端的“内容通胀”与发现成本上升，使单款产品的成功越来越难以复制；长期胜负取决于能否持续供给内容、维系用户关系并延长产品生命周期。这恰恰是具备社交关系链、账号体系与长青运营方法论的平台型公司的结构性优势所在。</p>
+          </div>
+        </section>
+        <section class="chapter" id="chapter-02" data-toc-section aria-labelledby="chapter-02-title">
+          <header class="chapter-head">
+            
+            <div class="chapter-heading">
+              
+              <h2 class="chapter-title" id="chapter-02-title"><span class="chapter-num">二、</span>全球市场总量：不只是回暖，而是总量中枢的完整跃迁</h2>
+            </div>
+          </header>
+          <div class="chapter-content">
+            <p class="chapter-lead">回看2025年9月的预测口径：全球游戏市场预计1888亿美元、同比增长3.4%，其中主机受Switch 2发售驱动预计增长5.5%至459亿美元，移动预计1030亿美元保持55%份额，PC预计增长2.5%至399亿美元；全球玩家规模预计36亿、增长4.4%，其中有30亿移动玩家、9.36亿PC玩家与6.45亿主机玩家。这份预测代表的是当时对行业温和修复的常规判断，即增长仍在，但幅度有限。</p>
+            <p>终值口径下，市场总量完成了一次向上跃迁：Newzoo在2025年12月已将移动全年收入预期从1030亿美元上调至1080亿美元，PC从399亿上调至430亿，最终全年规模落在2016亿美元，首次突破2000亿美元关口。分平台看，移动约1133亿美元、占比56%，主机约447亿美元，PC约436亿美元。然而，移动在“下载量下滑”的背景下仍实现10.7%的收入增长，这意味着移动端的货币化深度（单用户付费）在提升，而非用户盘子的扩张。</p>
+            <p>更重要的是，这一轮扩张并非单点冲高，而是全平台、全区域的同步放量：移动以最大的绝对增量继续担当基本盘，PC录得有记录以来最强的年度增速，主机虽增速最低但仍保持正增长。三大平台同向上行，说明需求的扩张是普遍性的，而非由某一代硬件或某一款爆款单独撑起。总量从“区间下沿”走到“区间上沿”，反映的是行业需求底座的整体变宽、变厚。</p>
+            <p>这与第一部分“用户见顶”的判断并不矛盾，反而互为补充：玩家规模的天花板已经清晰，但市场总量的天花板并未随之到来。当玩家数几乎不再增长而收入仍在加速，说明行业的增长空间已经从人数转移到人均。同样的36亿人，正在贡献显著更多的支出。存量用户不是增长的终点，而是新一轮总量扩张的起点：渗透率见顶锁死的是用户数量的上限，而非消费深度的上限。</p>
+            <p>这种扩张还具备可持续性。它由持续投入长线运营的成熟产品、内容供给的跨端覆盖与渠道结构的优化共同支撑，而非依赖一次性脉冲：移动在被判定增速放缓之后仍贡献最大增量，PC在缺乏单一超级大作的情况下依靠多层次内容实现最强增速，都说明扩容的动力来自日常经营能力，而非偶然事件。行业并非在存量中做零和切分，而是在同一批用户身上，把可开发的总量边界持续向外推。</p>
+            <p>因此，对研究者而言，比单年点预测更有价值的，是预测修正的方向是否连续且同向：当修正持续出现、并同时落在不同平台与不同区域上时，它所反映的便是总量中枢的上移，而非统计误差。从1888亿到2016亿的128亿美元差额，正是行业真实需求被低估的幅度，也是存量时代依然可以扩张总量最直接的证据。</p>
+          <figure class="data-figure" id="table-1" aria-labelledby="table-1-caption">
+            <figcaption class="data-caption" id="table-1-caption"><span class="caption-index">表1：</span><span>Newzoo全球游戏市场预测的口径演变（资料来源：Newzoo各期报告公开摘要）</span></figcaption>
+          <div class="table-shell">
+            <div class="table-scroll" role="region" tabindex="0" aria-label="数据表 1">
+              <table class="data-table" aria-labelledby="table-1-caption">
+                <thead>
+                  <tr>
+                    <th scope="col">指标</th>
+                    <th scope="col">2025年9月预测</th>
+                    <th scope="col">2025年终值</th>
+                    <th scope="col">修正幅度</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>全球市场规模</td>
+                    <td>1888亿美元（+3.4%）</td>
+                    <td>2016亿美元（+9.1%）</td>
+                    <td>+6.8%</td>
+                  </tr>
+                  <tr>
+                    <td>移动</td>
+                    <td>1030亿美元</td>
+                    <td>1133亿美元（+10.7%）</td>
+                    <td>+10.0%</td>
+                  </tr>
+                  <tr>
+                    <td>主机</td>
+                    <td>459亿美元（+5.5%）</td>
+                    <td>约447亿美元（+2.8%）</td>
+                    <td>-2.6%</td>
+                  </tr>
+                  <tr>
+                    <td>PC</td>
+                    <td>399亿美元（+2.5%）</td>
+                    <td>约436亿美元</td>
+                    <td>+9.3%</td>
+                  </tr>
+                  <tr>
+                    <td>全球玩家</td>
+                    <td>36亿（+4.4%）</td>
+                    <td>35.4亿量级</td>
+                    <td>基本持平</td>
+                  </tr>
+                  <tr>
+                    <td>2026年展望</td>
+                    <td>—</td>
+                    <td>2139亿美元（+6.1%）</td>
+                    <td>—</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </figure>
+          </div>
+        </section>
+        <section class="chapter" id="chapter-03" data-toc-section aria-labelledby="chapter-03-title">
+          <header class="chapter-head">
+            
+            <div class="chapter-heading">
+              
+              <h2 class="chapter-title" id="chapter-03-title"><span class="chapter-num">三、</span>区域结构：中美双核与增长极向新兴市场迁移</h2>
+            </div>
+          </header>
+          <div class="chapter-content">
+            <p class="chapter-lead">区域格局呈现“双核+多极”：亚太以876亿美元领跑，欧洲贡献331亿美元，拉美83亿美元、中东非71亿美元，虽然拉美和中东非基数小但增速更快；中美两国分别以498亿美元与496亿美元合计占去全球玩家支出的一半，这样的结构意味着：任何全球内容战略都无法绕开这两个市场，而两者的监管环境、渠道结构与用户偏好差异极大，能够在两边同时经营好内容的公司，全球屈指可数。</p>
+            <p>值得强调的是，行业增长极正在发生位置上的迁移。以北美、西欧、日韩为代表的成熟市场，用户渗透已接近饱和，增量空间有限，竞争的核心从“抢新用户”转为“抢存量时长与存量预算”，现阶段比的是内容更新频率、社区运营精度与长线服务能力，本质上是一场存量深耕，增长更多来自客单价提升与生命周期延长，而非用户规模扩张。</p>
+            <p>真正提供增量的是拉美、中东非（MENA）与东南亚这批移动优先的新兴市场。它们的共同特征十分鲜明：用户规模大、增长快，但单位用户价值偏低。一方面，当地玩家的付费能力与付费习惯仍在培育期，单客价值天然低于成熟市场；另一方面，支付与渠道环境高度碎片化，本地化支付方式繁杂、结算环节多，使得“一套全球通用的付费体系”难以直接落地，支付成功率本身就成为变现效率的隐性天花板。终端结构也反过来塑造了产品形态：低中端安卓机型为主，要求产品在包体、帧率与弱网适配上做取舍，重度高画质产品在这些市场天然吃亏。</p>
+            <p>这决定了新兴市场与成熟市场需要两套完全不同的变现逻辑。在成熟市场，用户付费意愿强、支付链路成熟，适合以高质量内容支撑的中重度内购模式，靠内容深度与运营节奏把单客价值做深；而在新兴市场，更现实的路径是以广告变现为基本盘、以内购为增量的混合变现，所以需要用低门槛、短对局、易上手的产品先把规模做起来，再依靠广告填充与分层付费设计逐步抬升单位价值，而不是把成熟市场的重度内购模型原样搬过去。换句话说，成熟市场“向上做深”，新兴市场“向外做广”，两者是深度与广度的分工，而不是同一套打法的复制。</p>
+            <p>中国公司的出海路径与这一区域分化高度契合，已形成清晰的分层打法。在成熟市场，中国厂商依靠策略类（SLG）、射击类等运营周期长、付费纵深足、适配长线经营的中重度品类，与全球头部产品正面竞争，赚的是内容深度与运营能力的钱；在新兴市场，则以休闲、轻竞技等低门槛、轻量化、天然适配广告变现的产品切入，赚的是用户规模与覆盖广度的钱。这本质上是把同一套工业化研发与买量能力，按区域特征做了差异化的产品与变现匹配。即用重度产品承接成熟市场的高价值用户，用轻量产品承接新兴市场的大规模用户，整体构成“成熟市场贡献收入、新兴市场贡献增量”的双层结构。后文对中国自研游戏出海收入的品类结构分析，将进一步印证这一路径。</p>
+          </div>
+        </section>
+        <section class="chapter" id="chapter-04" data-toc-section aria-labelledby="chapter-04-title">
+          <header class="chapter-head">
+            
+            <div class="chapter-heading">
+              
+              <h2 class="chapter-title" id="chapter-04-title"><span class="chapter-num">四、</span>中国市场：总量见顶之后的“价值型扩容”</h2>
+            </div>
+          </header>
+          <div class="chapter-content">
+            <p class="chapter-lead">中国音数协游戏工委发布的《2025年中国游戏产业报告》显示，2025年国内游戏市场实际销售收入3507.89亿元、同比增长7.68%，用户规模6.83亿、同比增长1.35%，双双创历史新高；自主研发游戏国内市场收入2910.95亿元，自研游戏海外市场收入204.55亿美元、同比增长10.23%，连续六年超过千亿元人民币规模。</p>
+            <p>细分结构的变化比总量更有信息量：移动游戏实销收入2570.76亿元、增长7.92%；主机游戏实销收入83.62亿元、同比激增86.33%；电子竞技游戏市场实销收入1700.51亿元、增长18.96%；小程序游戏收入535.35亿元、大幅增长34.39%，其中内购364.64亿元占68.11%、广告变现170.71亿元占31.89%。</p>
+            <p><strong>所谓“价值型扩容”，指的是同一批用户在更长周期里贡献更多收入，而非依靠人数把盘子做大。这一点在中国市场已是既成事实：收入与用户两条曲线彻底分岔，前者持续上行，后者几近走平。</strong>两组数字值得并排阅读。第一组是“收入+7.68%”对“用户+1.35%”，收入增速是用户增速的5.7倍，中国市场的增长已主要由单用户价值提升所驱动，用户规模的贡献退居次要位置。这正是前一部分“从规模驱动转向价值驱动”在中国市场上的翻版：中国不是这条规律的例外，而是它最清楚的样本。换言之，2025年国内市场的扩容质量，高于它的扩容速度。第二组是“主机+86.33%”对“移动+7.92%”，主机收入绝对额（83.62亿元）虽仅为移动（2570.76亿元）的三十分之一，但增速显示国内玩家对高品质买断内容与跨端体验的需求正在觉醒，<strong>多端互通成为2025年增长归因中官方点名的四大因素之一。</strong>主机这一项的意义不在体量，而在方向：它说明“高品质内容＋跨端”已经从少数人的偏好变成了看得见的增量来源。把同一批人从手机延伸到PC或主机，赚的不是新用户，而是同一个人的更多时长和更深付费，这正是“跨端经营扩大单客价值”能成立的原因。</p>
+            <p>小程序游戏的收入构成，提供了另一种价值型扩容样本。它靠低门槛把不下载独立客户端、也不愿重度付费的人群纳入付费与广告变现的覆盖范围：先用轻量形态把覆盖面做宽，再用内购加广告把规模折成收入。这与新兴市场的变现逻辑相通，做轻不等于做低，而是对付费意愿低、决策门槛低的人群更有效的价值提取方式。</p>
+            <p>增长动能方面，游戏工委归因于四点：移动游戏品质提升与新品表现出色、头部长青游戏创新玩法与优化运营、小程序游戏增长强劲、产品多端互通带动玩家扩张。这四点不是并列关系，而是分工关系：新品与品质决定增量能有多高，长线运营决定存量能守多稳，小程序负责拓宽人群，跨端负责把单客价值做大。四样凑齐，才是“价值型扩容”的完整机制，也才解释了为什么用户几乎不涨、大盘还能接近8%的增长。</p>
+            <p>进入2026年，上半年国内游戏市场收入1884.5亿元、同比增长12.17%，用户规模6.84亿、仅增0.82%，用户增幅已经被压到很薄一层，而同期供给仍在变多；2025年全年版号1771款，2026年1至7月已发放国产版号919款、其中7月单月179款创年内新高。一边是收入在加速往上窜，另一边是用户人数几乎原地踏步，而且这个差距在2026年越拉越大。供给越来越松、用户几乎不增，这两件事同时发生，说明市场已经从“好产品不够卖”变成了“好产品要抢人”。往后版号不再自动等于收入，一款产品能不能成，更多取决于内容质量、运营能力和分发效率。换句话说，价值型扩容的门槛在抬高：能挖深的厂商继续增长，只能拉新的厂商将率先失速。</p>
+            <p>综上，中国游戏市场以用户扩张为主要驱动的增长阶段已经过去，此后收入增长与用户增长之间的差距可能会不断拉大。用户规模受制于人口与上网人数上限，自然增量逐年变薄，而收入仍可依靠内容与运营维持弹性。近年的增量主要由单用户价值提升与新品类拓展（小程序、主机、电竞）所支撑。由此带来的直接推论是：行业经营重心已从“流量获取”转向“付费深度”与“生命周期管理”，而长线运营能力正是支撑这一转向的根基。落到行动上，中国市场的长期命题只有两项：一是把现有用户的生命周期延长、价值挖深，二是把新形态、新终端带来的边缘人群更充分地转化为付费用户。放到全球视野下，中国厂商的比较优势也不在于“还能拉到多少人”，而在于“能否把同一批人挖得更深、留得更久”，这恰恰是最具可迁移性的出海能力。</p>
+          </div>
+        </section>
+        <section class="chapter" id="chapter-05" data-toc-section aria-labelledby="chapter-05-title">
+          <header class="chapter-head">
+            
+            <div class="chapter-heading">
+              
+              <h2 class="chapter-title" id="chapter-05-title"><span class="chapter-num">五、</span>谁在贡献增量：国内基本盘、出海与定价权</h2>
+            </div>
+          </header>
+          <div class="chapter-content">
+            <p class="chapter-lead">在人口红利消退、买量成本抬升的环境下，全球与中国游戏市场的增长究竟由哪些力量支撑？本章从四个角度拆解需求的来源：国内基本盘的结构、出海第二曲线的成色、头部内容重新夺回定价权，以及中美日三大市场增长方式的分化。</p>
+            <h3 class="subhead" id="section-5-1" data-toc-section><span class="subhead-no">5.1</span><span>国内增量：移动仍是绝对主力，小程序提速</span></h3>
+            <p>2025年国内游戏市场规模增速并不低，但这一总量表现之下，各细分板块对市场的贡献远不均衡：移动游戏体量大、增速稳，小程序游戏体量小、增速快，主机游戏则刚刚起步。判断国内市场需求的具体情况，关键在于看清市场增量分别由哪些板块贡献，以及这种贡献能否延续到2026年。表2按统一口径进行了方向性的增量测算。</p>
+          <figure class="data-figure" id="table-2" aria-labelledby="table-2-caption">
+            <figcaption class="data-caption" id="table-2-caption"><span class="caption-index">表2：</span><span>2025年中国游戏市场增量结构测算（根据公开数据计算）</span></figcaption>
+          <div class="table-shell">
+            <div class="table-scroll" role="region" tabindex="0" aria-label="数据表 2">
+              <table class="data-table" aria-labelledby="table-2-caption">
+                <thead>
+                  <tr>
+                    <th scope="col">细分板块</th>
+                    <th scope="col">2025年收入<br>a</th>
+                    <th scope="col">同比<br>b</th>
+                    <th scope="col">估算增量<br>c=a-a/(1+b)</th>
+                    <th scope="col">对总增量贡献<br>d=c/250.2亿元</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>移动游戏</td>
+                    <td>2570.76亿元</td>
+                    <td>+7.92%</td>
+                    <td>约188.7亿元</td>
+                    <td>约75.4%</td>
+                  </tr>
+                  <tr>
+                    <td>小程序游戏</td>
+                    <td>535.35亿元</td>
+                    <td>+34.39%</td>
+                    <td>约137.0亿元</td>
+                    <td>口径交叉，不计入</td>
+                  </tr>
+                  <tr>
+                    <td>主机游戏</td>
+                    <td>83.62亿元</td>
+                    <td>+86.33%</td>
+                    <td>约38.8亿元</td>
+                    <td>约15.5%</td>
+                  </tr>
+                  <tr>
+                    <td>电竞游戏（口径含移动等）</td>
+                    <td>1700.51亿元</td>
+                    <td>+18.96%</td>
+                    <td>约271.0亿元</td>
+                    <td>口径交叉，不计入</td>
+                  </tr>
+                  <tr class="is-total">
+                    <td>市场总量</td>
+                    <td>3507.89亿元</td>
+                    <td>+7.68%</td>
+                    <td>约250.2亿元</td>
+                    <td>100%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </figure>
+            <p class="table-note">注：以上表各细分公布的2025年同比增速反推2024年基数（上年基数=当年值÷(1+增速)；增量=当年值−上年基数），再计算增量占总增量的比重。小程序游戏与移动游戏在统计口径上可能存在交叉（小程序运行环境大多基于移动端），本表仅作方向性分解。</p>
+            <p>基于上述增量结构测算，细分板块的市场价值差异主要体现在三个层面：一是移动游戏贡献了约四分之三的绝对增量，“移动基本盘”并未被小程序所替代，二者更多是共生共存的轻重光谱；二是小程序游戏以约34%的增速贡献了与自身体量不成比例的增量，其广告变现部分（170.71亿元）实质上是将休闲用户的注意力变现，向广告主输出流量价值，是“中国特有的IAA+轻IAP混合变现试验场”；三是主机86%的增速虽建立在极小基数之上，但信号意义大于规模意义：国内核心玩家为高品质内容付费的意愿在真实上升，与GTA6的全球定价权现象互为印证。</p>
+            <p>综合来看，国内需求呈现“移动大盘稳固、小程序变现创新、主机小众高增”的结构性特征，而非全面回暖。2026年市场增量能否持续释放，核心取决于两点：一是作为增量基本盘的成熟移动端产品能否维持稳定的收入表现，二是小程序广告变现模式能否有效对冲广告主预算波动的影响。主机市场的高增速提示核心玩家付费意愿的真实抬升，但按当前体量，未来两三年内它更多是风向标，而非增长引擎。</p>
+            <h3 class="subhead" id="section-5-2" data-toc-section><span class="subhead-no">5.2</span><span>出海：从“可选增量”变为“第二主场”</span></h3>
+            <p>当国内市场增速回落至个位数，出海承担着中国厂商第二增长曲线的角色。2025年的出海数据，可以从总量、区域与品类三个维度观察。</p>
+            <p>2025年自研游戏海外收入204.55亿美元、增长10.23%，其中自研移动游戏海外收入184.78亿美元、增长13.16%；美、日、韩仍为主要市场，占比分别为32.31%、16.35%、9.15%，合计57.81%。品类上，海外收入前100的自研移动游戏中策略类（含SLG）占49.96%仍居首位，射击与角色扮演分别占9.69%与9.39%。</p>
+            <p>从2025年全年看，自研游戏海外整体收入同比增长10.23%，其中自研移动游戏海外收入同比增长13.16%，均高于国内游戏市场7.68%的增速；到2026年上半年，海外收入123.72亿美元，同比增长30.22%，为近六年最大半年度增幅，与国内市场的增速差距进一步拉大。出海由此从“对冲国内政策波动的选项”变成头部厂商收入结构中一块实打实的支柱。品类上的强偏科同样值得留意：策略类一家独占海外收入近五成，说明中国厂商在全球市场的比较优势仍集中在“长线数值经营+全球同服”的SLG范式；射击、RPG虽分别有《三角洲行动》《燕云十六声》等突破，但尚未改变品类结构。这种结构也埋下了隐忧：SLG赛道的买量成本逐年抬升，而品类创新不足，未来三年的出海竞争将从“买量效率”转向“内容品质与本地化深度”。</p>
+            <p>增速差距仍在扩大，第二曲线远没到见顶的时候。但策略类近五成的收入集中度是一把双刃剑：它既印证了中国厂商在SLG范式上的全球比较优势，也意味着出海收入对单一品类的买量成本高度敏感。《三角洲行动》《燕云十六声》在射击与RPG上的突破尚未改写品类结构，这是未来三年最值得跟踪的边际变量。</p>
+            <h3 class="subhead" id="section-5-3" data-toc-section><span class="subhead-no">5.3</span><span>头部内容的定价权回归</span></h3>
+            <p>判断需求强弱最直接的证据，是消费者愿意付多少钱。2026年GTA6的发售，为买断制游戏能否重新掌握定价权提供了一个罕见的观察样本：在一个长期由“免费+内购”主导的行业里，玩家是否还愿意为一次性付费支付溢价？</p>
+            <p>需求侧最硬的证据来自GTA6：2026年11月19日发售，标准版79.99美元、终极版99.99美元，发行前预售达3250万份创历史纪录，首日零售销售37.9亿美元；Metacritic评分99。</p>
+            <p>定价处于行业高位的头部大作取得了史上最高的首日零售额，这并非怀旧情绪的再现，而是定价权回归的信号：当内容稀缺性足够强、IP积累足够深厚，买断制反而能够成为利润率最高、现金流最清晰的商业模式。它对行业的启示是双重的：一方面，对于拥有成熟长线运营能力的厂商，持续运营模式仍是收入的基本盘；另一方面，对于拥有顶级制作能力的厂商，买断制叠加持续内容更新的混合模式正在打开提价空间。未来三年，全球游戏定价体系的基准将被重新界定。</p>
+            <p>GTA6证明了“顶级内容+顶级IP”可以突破免费模式的定价天花板，但这样的作品在全球屈指可数，其成功难以复制。对行业更现实的影响是定价分层：头部买断制作品获得提价空间，腰部产品则被迫向订阅与深度折扣让利，未来三年全球游戏定价体系将从统一定价转向按品质分层。对资本市场而言，这一事件的意义不在于复制GTA6本身，而在于识别哪些公司握有“向上一层定价”的期权。</p>
+            <h3 class="subhead" id="section-5-4" data-toc-section><span class="subhead-no">5.4</span><span>国际比较：三种增长范式的分化</span></h3>
+            <p>中美日是全球前三大游戏市场。三者收入相近，但增长来源、玩家结构与变现方式各不相同：中国靠做大单用户价值与开拓新场景，美国靠少数头部新品拉动，日本靠核心玩家的高强度付费维持。全球发行不存在一套可以通吃的打法。未来三年三个市场不会收敛，反而会因为AI产能、主权资本与监管差异而进一步分化。</p>
+            <p>中国是“运营驱动型”：收入增速（7.68%）数倍于用户增速（1.35%），增长靠长青产品的ARPPU深挖与小游戏等新品类创造，波动小但天花板受制于单用户付费习惯。《王者荣耀》《和平精英》这类上线多年的产品构成收入基本盘，小游戏等新品类则承接了主要增量。用户总量已经封顶，增长来自两头：一头是把原本不下载游戏的人拉进小程序场景，另一头是在既有产品里把付费做深。美国是“内容脉冲型”：GTA6单个产品即可在一年内为全球主机与PC市场贡献数个百分点增速，上行猛烈、回落同样剧烈。年度走势由少数旗舰产品的发售时点决定，PC与主机收入中买断制付费占比更高，一款头部大作就能改写全年曲线。日本是“核心付费驱动型”：人口负增长背景下，市场依靠高ARPPU核心用户与经典作品跨世代复购维持存量，主机软件定价二十年稳步上移。《Fate/Grand Order》、《怪物猎人》等作品的长线经营，体现的是少数高付费玩家的反复投入。同是“挖存量”，中国挖的是新场景带来并逐步转化的泛用户，日本挖的是规模有限、逐年收缩的核心用户群；前者靠场景与转化效率，后者靠内容供给与付费深度，两者的获客方式与天花板并不相同。</p>
+            <p>三种增长方式对厂商的能力要求截然不同。运营驱动要求组织的长线迭代纪律，内容脉冲要求研发的峰值管理能力，核心付费驱动要求资产经营的耐心。这些能力背后是组织能力的差距，几乎不可速成：中国厂商强于长线运营，正在向高投入内容补课；美国厂商握有内容脉冲与核心付费驱动的双重优势，但受制于研发成本；日本厂商的核心付费驱动模式，则可能面临AI产能冲击下“内容稀缺性下降”的潜在解构。</p>
+            <p>落到执行上，同一家公司在中美日三个市场应配置不同的产品组合、定价策略与回收周期：在中国以长线运营产品守住基本盘、以小游戏拓展新增人群，在美国围绕头部内容卡位发售窗口并承受年度波动，在日本围绕核心用户做长期内容供给。用一套打法打三个市场，是过去五年出海失误的主要来源。</p>
+          </div>
+        </section>
+        <section class="chapter" id="chapter-06" data-toc-section aria-labelledby="chapter-06-title">
+          <header class="chapter-head">
+            
+            <div class="chapter-heading">
+              
+              <h2 class="chapter-title" id="chapter-06-title"><span class="chapter-num">六、</span>政策与技术环境：版号常态化与AI变量</h2>
+            </div>
+          </header>
+          <div class="chapter-content">
+            <p class="chapter-lead">政策面出现了十年未有的积极表述：《中共中央关于制定国民经济和社会发展第十五个五年规划的建议》首次提出“引导网络游戏健康发展”，叠加版号发放常态化（2025年全年1771款、2026年前7个月919款），行业面对的监管不确定性处于2018年以来的最低水平。</p>
+            <p>这一轮变化不是监管退场，而是监管换了抓手。过去行业最大的不确定性来自“有没有版号”，现在不确定性转向“版号拿到之后，产品能不能活下来”。数量端的闸门已经打开，内容端与精品化的门槛反而在抬高。换句话说，版号正在从决定生死的稀缺资源，退回到决定能否上线的准入条件。</p>
+            <p>这对不同类型公司的意义完全相反。对有稳定产品管线、能承担长周期品质投入的公司，常态化意味着排期可预期、资金可回收，研发决策第一次可以建立在中期的确定性之上。对依赖“拿号即变现”、靠换皮与短期套利的项目，常态化恰恰是坏消息。当供给不再稀缺，牌照本身不再构成护城河，项目价值只能回到产品力本身。</p>
+            <p>更深层的变化在于，版号常态化以政策风险置换了市场风险。在供给受限的年份，拿到版号本身就是竞争壁垒，行业的中枢由审批节奏决定。而在供给常态化之后，审批不再为市场“限流”，同一时间窗内上线产品的密度随之上升，用户注意力成为真正被争夺的稀缺项。这也解释了政策环境趋于友好、从业者的竞争体感反而加重的原因：并非监管再度收紧，而是原先被审批挡在门外的供给，如今全部进入同一片市场。国内如此，海外同理：Steam与移动端的高发行量环境，早已让“被看见”比“被批准”更难。</p>
+            <p>供给宽松的另一面是“内容通胀”：Steam年度新作发行量已连续多年刷新高点，2025年再度创下历史纪录，各家追踪口径均落在“两万款以上”的区间。发行量的扩张速度快于全球游戏收入9.1%的年度增幅（Newzoo终值口径）与4.4%的玩家规模增幅（Newzoo2025年9月口径），单款新作可获得的收入与用户注意力因而持续摊薄，发现成本（营销费用占流水比例）系统性抬升。叠加买量市场成熟，中小团队的获客困境将长期化，行业出清与头部集中因此成为必然趋势。</p>
+            <p>内容通胀与AI普及在时间上高度重合，这并非偶然，而是两条相互强化的趋势。当发行门槛下降、供给数量上升，单款产品的预期收益被摊薄，厂商的首要反应便是压缩单位内容的生产成本。AI恰好在这一时点提供了产能弹性，于是“供给扩张—单品收益下降—降本压力上升—AI渗透加速—供给进一步扩张”的循环由此形成。</p>
+            <p>由此衍生的变化主要体现在两个层面。供给端，内容通胀不会因行业出清而自然缓解，因为AI同时降低了进入门槛与退出成本：团队可以更低成本入场，也可以更低成本转换方向。竞争层面，短期而言，这有利于掌握数据、渠道与发行能力的平台型公司；中期而言，竞争焦点将由“能否做出产品”转向“能否留住用户、能否算清投入产出”。</p>
+            <p class="quote-intro">在影响未来格局的技术变量中，AI的权重显著高于其他选项。Newzoo首席市场分析师MichielBuijsman的判断具有代表性：</p>
+            <blockquote class="pullquote"><p lang="en">The strongest momentum through 2028 will come from console and PC, narrowing the gap with mobile. The next few years will be defined less by market size and more by how publishers capture lifetime value. Early Access timing, post-launch support, and the rise of UGC ecosystems like Roblox are no longer tactical choices - they're core strategies.</p></blockquote>
+            <p>该判断指向一个共同方向：未来几年的竞争核心不在市场规模的扩张，而在单用户生命周期价值的经营，即发行节奏、上线后的持续运营与UGC生态的构建，正由执行层面的选项上升为战略层面的必需。这与本节主线一致：AI对内容产能与运营成本的重塑，是未来三年最可能直接作用于行业利润表的技术变量。</p>
+            <p>判断一项技术的影响权重，依据不在于概念的新旧，而在于它是否改变行业的成本结构。AI直接作用于游戏行业最沉重的两项支出：内容生产与用户获取，其在利润表上的传导更快、也更直接。</p>
+            <p>AI的影响可以拆成两层。第一层是生产端。美术、动画、代码、测试、本地化与买量素材等环节的标准化工作被批量接管，研发从人力密集型转向算力与工具密集型，绝对制作成本下降，迭代速度上升。这一层最容易量化，却也最先被“用尽”：当所有厂商都能以更低成本生产同等质量的素材，节省下来的成本会在竞争中被让渡出去，表现为内容更卷、更新更快，而不是利润更厚。因此，AI真正的价值不在省钱，而在把省下来的资源重新配置：更多版本验证、更快试错、更细分的题材覆盖，以及对既有产品的持续内容供给。后者恰恰是延长生命周期、提升单客价值的前提。第二层是产品端，也是更不确定、但天花板更高的一层：AI进入玩法本身。智能NPC、动态剧情、个性化难度与实时生成内容，可能让游戏从“预设内容”走向“为单个用户生成内容”。从现阶段的产业路径看，主流形态仍是“AI+游戏”：以游戏的内容与品质为本，把AI嵌入研发、运营与玩法环节，用AI提升内容产出效率与体验上限，而非以AI替代游戏本身。这一层的难点也不在技术可行性，而在可控性与成本控制：生成内容的质量稳定性、叙事一致性、合规风险与推理成本，都会决定它能走多快、走多深。</p>
+            <p>版号与AI两条线索共同指向本节的结论：政策端解决“能否开发与上线”的准入问题，AI端解决“能否承担成本、能否长期维持”的经营问题，两者同时放宽，带来的并非行业普遍改善，而是竞争维度的整体上移。当准入不再稀缺、产能不再稀缺，稀缺的只剩两件事：对用户的理解，以及把内容变成长期服务的能力。中小团队的出路因而不在于比大厂产出更多内容，而在于以更聚焦的切口、更快的迭代与更精准的人群经营，将有限的内容投入用于留存效率最高的环节。对行业整体而言，这是一次典型的成熟期演进：门槛从“拿到资格”上移到“持续经营”，AI加速了这一上移过程，而非取代了这一过程。</p>
+          </div>
+        </section>
+        <section class="chapter" id="chapter-07" data-toc-section aria-labelledby="chapter-07-title">
+          <header class="chapter-head">
+            
+            <div class="chapter-heading">
+              
+              <h2 class="chapter-title" id="chapter-07-title"><span class="chapter-num">七、</span>增长测算：ARPU、用户渗透与收入版图</h2>
+            </div>
+          </header>
+          <div class="chapter-content">
+            <p class="chapter-lead">国内游戏市场已进入存量阶段，后续增长可由两个变量解释：单用户付费水平的变化，以及用户规模仍有多少扩张空间。本节以公开数据分别测算两项指标，并对照国内产业统计口径与Newzoo全球口径，给出中国厂商全球收入规模的量级判断。</p>
+            <h3 class="subhead" id="section-7-1" data-toc-section><span class="subhead-no">7.1</span><span>付费深度：中国游戏用户ARPU测算</span></h3>
+            <p>市场实际销售收入除以游戏用户规模，即得人均年付费（ARPU），该指标反映存量用户的变现深度。按中国音数协游戏工委《2025年中国游戏产业报告》，2025年国内市场实际销售收入3507.89亿元、游戏用户6.83亿，两者相除，人均年付费约513.6元。以同一口径回溯2023年：当年收入3029.64亿元、用户6.68亿，人均约453.5元。</p>
+          <figure class="data-figure" id="table-3" aria-labelledby="table-3-caption">
+            <figcaption class="data-caption" id="table-3-caption"><span class="caption-index">表3：</span><span>中国游戏用户ARPU测算（2023年与2025年对比）</span></figcaption>
+          <div class="table-shell">
+            <div class="table-scroll" role="region" tabindex="0" aria-label="数据表 3">
+              <table class="data-table" aria-labelledby="table-3-caption">
+                <thead>
+                  <tr>
+                    <th scope="col">指标</th>
+                    <th scope="col">2023年</th>
+                    <th scope="col">2025年</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>市场实际销售收入a</td>
+                    <td>3029.64亿元</td>
+                    <td>3507.89亿元</td>
+                  </tr>
+                  <tr>
+                    <td>游戏用户规模b</td>
+                    <td>6.68亿</td>
+                    <td>6.83亿</td>
+                  </tr>
+                  <tr class="is-total">
+                    <td>ARPU c=a/b</td>
+                    <td>453.5元/人/年</td>
+                    <td>513.6元/人/年</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </figure>
+            <p>两年之间，ARPU累计提高约13.2%，年均复合增速约6.4%，而同期用户规模年均仅增长约1.1%；2023至2025年市场约15.8%的累计收入增长中，绝大部分来自每个人多花的钱，而不是多了多少人。增长的主引擎由用户扩张切换至付费深化，是国内市场最确定的结构性事实。放到全球坐标里，按Newzoo数据，2025年全球玩家支出2016亿美元、玩家约35.8亿，人均约56美元；中国用户按2025年12月下旬人民币对美元中间价约7.04折算约73美元，已超过全球均值。不过，全球均值被印度、东南亚、拉美等低付费市场大幅稀释，并不能反映成熟市场的真实水平；与美日韩等核心市场相比，中国用户的年付费目前仍有差距。真正决定增长空间的不是与全球均值的高下，而是与成熟市场的这段距离，这正是付费深化仍可继续推进的余量所在。</p>
+            <h3 class="subhead" id="section-7-2" data-toc-section><span class="subhead-no">7.2</span><span>用户天花板：游戏渗透率测算</span></h3>
+            <p>用户规模的上限可由渗透率界定，即游戏用户在全体网民中的占比。截至2025年6月，我国网民规模11.23亿（中国互联网络信息中心报告），同期国内游戏用户规模为6.83亿，渗透率约60.8%，相当于每10个网民中约有6个在玩游戏。</p>
+            <p>渗透率是否仍有上行空间，需同时考察理论上限与实现速度。参照成熟市场经验，假设渗透率的天花板在75%至80%之间（此为研究假设，非引用数据），对应潜在增量约1.6亿至2.2亿人。但需求侧的现实是，用户增长已连续多年低于1%：2021年国内游戏用户6.66亿，2025年为6.83亿，年均净增约425万人。以这一速度消化上述空间，需要约38至51年。这表明理论空间虽在，但在可预见的经营周期内难以转化为实际增量，用户数量无法承担增长职能。渗透率超过六成还有一层政策含义：当游戏已经是全民性文化消费，监管逻辑便从“限制增量”自然转向“管理存量体验与内容质量”，这与“十五五”规划建议中“引导网络游戏健康发展”的表述相互印证。对厂商而言，本项测算与付费深度测算指向同一结论：把现有用户经营得更深，比寻找新用户更现实。</p>
+            <h3 class="subhead" id="section-7-3" data-toc-section><span class="subhead-no">7.3</span><span>国内外口径对照与收入版图：中国厂商全球规模测算</span></h3>
+            <p>讨论中国游戏产业，须区分“中国市场”与“中国厂商”两个概念：前者是地域市场，后者是以国内为总部的发行与研发主体，其收入包含海外部分。两家机构的统计口径亦不相同：Newzoo按“玩家支出”统计，游戏工委按“产业实际销售收入”统计，两者接近但不相等。把两个口径并排放在一起，2025年的图景是：Newzoo口径下，中国市场约498亿美元、美国约496亿美元，合计占全球玩家支出约一半；游戏工委口径下，国内市场实际销售收入3507.89亿元，按前文同一汇率，即2025年12月下旬人民币对美元中间价约7.04折算，折合约498亿美元，与Newzoo口径高度重合；此外，中国自研游戏在海外还有204.55亿美元收入。</p>
+          <figure class="data-figure" id="table-4" aria-labelledby="table-4-caption">
+            <figcaption class="data-caption" id="table-4-caption"><span class="caption-index">表4：</span><span>中国厂商全球收入版图与统计口径对照（2025年）</span></figcaption>
+          <div class="table-shell">
+            <div class="table-scroll" role="region" tabindex="0" aria-label="数据表 4">
+              <table class="data-table" aria-labelledby="table-4-caption">
+                <thead>
+                  <tr>
+                    <th scope="col">项目</th>
+                    <th scope="col">数值</th>
+                    <th scope="col">口径说明</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>国内市场实际销售收入</td>
+                    <td>3507.89亿元，折合约498亿美元</td>
+                    <td>游戏工委产业实销统计</td>
+                  </tr>
+                  <tr>
+                    <td>Newzoo中国市场</td>
+                    <td>约498亿美元</td>
+                    <td>中国玩家全部游戏支出</td>
+                  </tr>
+                  <tr>
+                    <td>自研游戏海外收入</td>
+                    <td>204.55亿美元</td>
+                    <td>游戏工委产业实销统计</td>
+                  </tr>
+                  <tr class="is-total">
+                    <td>中国厂商收入版图合计</td>
+                    <td>约700亿美元（498 + 204.55）</td>
+                    <td>跨口径简单加总</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </figure>
+            <p>在统一量级下观察，中国厂商的收入版图为国内498亿美元加海外204.55亿美元，合计约700亿美元，已超过日本市场（2024年约166亿美元，Newzoo数据），规模仅次于美国市场。这一版图的结构性特征在于内外盘严重不均衡：海外收入204.55亿美元，仅占中国厂商总收入版图的比重约29%。换言之，中国厂商已具备与全球第二大市场地位相称的供给能力，但其收入仍高度依赖本土市场，海外贡献明显低于其产品竞争力所对应的水平。海外收入若再翻一番，占比将升至约45%，国内与海外的收入结构将从“七三开”转为接近“五五开”，这本身就是中国游戏出海逻辑最直接的定量表达。这一结构还说明，国内付费深化已接近成熟市场特征，而海外收入占比偏低意味着全球化仍是增量弹性最大的方向。注：上述合计是跨口径的简单加总，只作方向性参考；严格的国际比较仍须以同一口径为前提。</p>
+          </div>
+        </section>
+        <section class="chapter" id="chapter-08" data-toc-section aria-labelledby="chapter-08-title">
+          <header class="chapter-head">
+            
+            <div class="chapter-heading">
+              
+              <h2 class="chapter-title" id="chapter-08-title"><span class="chapter-num">八、</span>游戏行业未来发展趋势：存量经营、AI与全球化推动的行业重构</h2>
+            </div>
+          </header>
+          <div class="chapter-content">
+            <p class="chapter-lead">过去两年行业发生的变化，意义不在于市场规模多出了几百亿美元，而在于支撑增长的前提换了。智能手机普及与新兴市场人口红利这两台旧引擎已接近物理上限，市场总收入却仍在加速，说明增长的动力已经转移到既有用户身上。这带来一个根本性推论：游戏公司真正的竞争对手不再是彼此，而是用户的厌倦速度。当新用户不再增加，所有厂商争夺的都是同一批人的时间与预算，谁能把这份预算留得更久，谁就能在存量时代继续长大。未来五年的行业演变，无论表现为AI渗透、出海深化，还是主机、电竞、UGC的兴起，都是同一个命题在不同维度上的展开。具体而言，以下七条主线值得重点跟踪。</p>
+            <p class="trend-point"><strong>第一，AI对游戏行业的改造将经历从降本到改型的两个阶段，降本红利不会沉淀为利润，数据闭环才是竞争的最终壁垒。</strong>第一阶段已经发生：美术外包缩水、买量素材批量生成、研发成本明显下降。但成本下降是全行业同步发生的，省下来的成本会立刻转化为更卷的内容供给和更快的更新节奏，而不会沉淀为任何一家公司的利润。真正改变格局的是第二阶段：AI改变了内容生产速度与内容消耗速度之间的相对关系。传统游戏的内容是有限的，玩家消耗内容的速度永远快于厂商生产内容的速度，版本之间的空窗期正是流失的高发期；当内容生产速度逼近消耗速度，游戏的形态将从消耗品转向持续服务，而这一漂移的前提是数据，只有知道玩家在哪一关流失、因何付费、对何种内容有反应，AI的产能才能精准填补流失缺口。AI的杠杆撬动的数据资产在谁手里，红利就归谁，这正是拥有账号体系与社交关系链的平台型公司所处的有利位置。玩法层面的智能NPC与动态生成仍受制于质量稳定性与推理成本，短期内更可能先在重玩价值高、单次体量小的品类落地，未来三年AI资源需要以生产端与运营端为主、玩法实验为辅。</p>
+            <p class="trend-point"><strong>第二，存量时代衡量产品的尺子将彻底更换，流水衰减率取代首月流水成为价值的核心变量，长青产品因此走向资产化。</strong>拉新年代看首月流水与下载量，因为它们预示产品能圈住多少人；当拉新的边际收益趋近于零，首月流水再高，若衰减曲线陡峭，累计收入反而不如一款起点平庸但衰减平缓的产品，一款成功游戏的现金流形态越来越接近一笔长久期债券，首月流水只是首期票息。与此相应，买量支出将由投资性支出还原为用户取得成本，厂商考核从首日回收与短期投资回报上移至生命周期价值、衰减斜率与回收周期。由此将推动三件事：版本规划、社区运营、跨端续接这些慢功夫的权重系统性上升；并购市场开始为老产品与强运营团队的组合独立定价，买存量、买衰减曲线将比买工作室更为常见，因为前者交易的是确定性，后者交易的是才华，而才华的方差太大；跨端从体验选项变为经营必需，率先打通账号、资产与社交关系的厂商，实际上把用户的迁移成本变成了自己的壁垒。</p>
+            <p class="trend-point"><strong>第三，出海将从产品出口转入能力出口的过渡带，品类多元化与本地化纵深决定下一轮出海</strong><strong>的胜负。</strong>过去十年的出海红利，建立在把国内验证过的数值框架与买量方法论复制到海外的模型上，赚的是时间差与效率差的钱，而这个前提正在消失，买量成本的抬升本身就是竞争白热化的证据。下一阶段的问题，不再是哪个品类还能复制上一轮的成功，而是中国的工业化研发能力能否在高内容密度品类里复制移动端的胜利：射击与角色扮演已出现突破迹象，但长线数值经营与重度内容依赖的是两套组织能力，无法自然嫁接。另一条路径是变现基础设施的输出，小程序游戏低门槛、广告变现、分层付费的混合模型，恰好对应支付环境碎片化的新兴市场的需求，这套在国内跑通的方法论，比任何单款产品都更适合作为出海的标准件。与此同时，数据主权、内容审查与税务合规正在把全球发行变成一项重合规业务，本地化的含义从翻译与美术风格扩展到法律实体、支付通道与社区运营，中小团队的出海窗口在系统性收窄。</p>
+            <p class="trend-point"><strong>第四，全球增长动能向主机与PC迁移叠加国内主机市场连年高增，一个结构性窗口正在打开，但中国厂商的进路将是先渠道后内容的渐进式爬升。</strong>中国游戏产业的能力积累过去几乎全部压在移动端，主机的缺席并非做不出好内容，而是缺少主机基因：手柄交互逻辑、买断制下的口碑经营，都与免费内购的逻辑相反。但条件正在成熟：长线项目的回收周期变得可预期，国内核心玩家为高品质内容付费的意愿已经得到验证，AI对研发成本的压缩又恰好降低了跨端门槛。终端分工也将随之清晰：手机承担覆盖与轻量时长，PC与主机承担体验深度与内容溢价，小游戏形态承担低付费意愿人群的首次触达；中重度项目的立项将默认包含多端架构，事后移植的经济性显著低于统一设计。未来五年更可能出现的图景，不是迅速做出自己的大作，而是先在跨端互通的产品上跑通主机渠道，再向重度内容逐步爬升，节奏取决于内容人才的储备深度。</p>
+            <p class="trend-point"><strong>第五，发行量的扩张与玩家注意力的刚性将使稀缺性从产能转向注意力与信任，竞争结构趋于哑铃化。</strong>内容供给持续膨胀而玩家注意力总量固定，发现成本将系统性抬升，竞争格局分化为两端：一端是具备账号体系、社交关系链与创作者生态的平台型产品，将分发问题内部化；另一端是风格鲜明、社群稳定的垂直精品，以有限的用户池实现足够的付费深度。缺乏辨识度、没有自有用户池、依赖外部投放的标准化产品，获客成本将长期高于生命周期价值，最先被出清。衡量发行的指标也将从曝光量转向自然量占比与自有用户池贡献的流水比例。</p>
+            <p class="trend-point"><strong>第六，电竞与衍生生态将超出营销工具的范畴，游戏的长期价值由此从流量生意沉淀为文化资产。</strong>当头部产品的生命周期以十年计，赛事体系就成为维持热度的基础设施：赛程填补版本空窗，选手与主播构成内容的再生产，线下赛事把线上时长转化为文化事件。衡量电竞的口径也将由观赛规模转为对产品回流率、活跃度与内容产出量的贡献，电竞从独立的利润中心转为增长与留存的工具。日本市场依靠核心玩家跨世代复购维持二十年稳定的先例说明，游戏的长期价值最终沉淀为文化资产，即角色、世界观与社区记忆；当游戏已经成为全民性的文化消费，IP的跨媒介运营就不再是变现的补充手段，而是延长文化资产寿命的主战场。</p>
+            <p class="trend-point"><strong>第七，定价权正从渠道向内容方迁移，全球定价体系将按品质明显分层，腰部产品的生存空间被两端挤压。</strong>顶级买断作品能够突破价格天花板，前提是内容稀缺性足够强；免费模式则借助D2C渠道第一次得以绕开渠道统一定价，按用户的生命周期价值分层收费。两端挤压之下，腰部产品既没有顶级内容支撑的提价空间，又缺乏自有渠道沉淀用户，只能退向订阅与深度折扣。未来五年渠道分成模式将随之松动，这一变化的影响可能超过任何单款游戏。</p>
+            <p>上述趋势的落点各不相同，却共同指向一个问题：当用户不再自然增长，行业靠什么继续增长。AI改变的是内容的品质与供给的可靠性，存量经营改变的是产品的衡量尺度，出海改变的是能力的输出方式，终端与定价的改变则把价值的主导权从渠道交还给内容方，而分发格局与电竞生态的重塑，最终都服务于用户关系的长期维系。答案也由此清晰：用户红利会耗尽，硬件周期会轮换，监管环境会松紧，唯有把同一批用户经营得更深、留得更久的能力可以穿越所有周期。</p>
+            <aside class="method-note" aria-label="数据说明">
+              
+              <p><strong>注：</strong>本文全部外部数据均引自公开来源，未使用任何无法溯源的数据。所有标注“测算”“估算”的数字为我基于公开数据的独立计算，计算公式与假设均在正文或测算框内完整披露；凡涉及假设的案例，均明确标注为假设。不同机构统计口径存在差异时，不做跨口径的简单加总。</p>
+            </aside>
+          </div>
+        </section>
+        
+        </article>
+
+        
+
+      </div><section class="appendix-page sheet" id="appendix" aria-labelledby="appendix-title">
+          <header class="appendix-head">
+            
+            <div class="chapter-heading">
+              
+              <h2 class="appendix-title" id="appendix-title">附录：参考来源</h2>
+              
+            </div>
+          </header>
+          <ol class="references">
+            <li class="reference"><span class="ref-num">[1]</span><span class="ref-body">World Game Community（援引Newzoo终值数据），2026-11-13。链接：<a href="https://worldgamecommunity.com/en/news/global-games-market-2025-2026-newzoo-200-billion/" target="_blank" rel="noopener noreferrer">https://worldgamecommunity.com/en/news/global-games-market-2025-2026-newzoo-200-billion/</a>。</span></li>
+            <li class="reference"><span class="ref-num">[2]</span><span class="ref-body">GamesIndustry.biz（援引Newzoo 2025年9月预测），2025-09-10。链接：<a href="https://www.gamesindustry.biz/newzoo-global-games-market-forecast-to-reach-1888bn-in-2025" target="_blank" rel="noopener noreferrer">https://www.gamesindustry.biz/newzoo-global-games-market-forecast-to-reach-1888bn-in-2025</a>。</span></li>
+            <li class="reference"><span class="ref-num">[3]</span><span class="ref-body">App2Top（援引Newzoo 2025年12月上调预测），2025-12-18。链接：<a href="https://app2top.com/news/newzoo-in-2025-gaming-market-revenue-grows-faster-than-expected-286495.html" target="_blank" rel="noopener noreferrer">https://app2top.com/news/newzoo-in-2025-gaming-market-revenue-grows-faster-than-expected-286495.html</a>。</span></li>
+            <li class="reference"><span class="ref-num">[4]</span><span class="ref-body">Publift（援引Newzoo 2025年终值与SteamDB），2026-12-06。链接：<a href="https://www.publift.com/blog/game-monetisation" target="_blank" rel="noopener noreferrer">https://www.publift.com/blog/game-monetisation</a>。</span></li>
+            <li class="reference"><span class="ref-num">[5]</span><span class="ref-body">PocketGamer.biz（援引Newzoo 2025年9月预测），2025-09-10。链接：<a href="https://www.pocketgamer.biz/newzoo-global-games-market-set-to-hit-1888bn-in-2025/" target="_blank" rel="noopener noreferrer">https://www.pocketgamer.biz/newzoo-global-games-market-set-to-hit-1888bn-in-2025/</a>。</span></li>
+            <li class="reference"><span class="ref-num">[6]</span><span class="ref-body">新华社：《2025年国内游戏市场实际销售收入超3500亿元》，2025-12-19。链接：<a href="https://www.news.cn/fortune/20251219/7fa550fa819f46cf83582c23c6edb745/c.html" target="_blank" rel="noopener noreferrer">https://www.news.cn/fortune/20251219/7fa550fa819f46cf83582c23c6edb745/c.html</a>。</span></li>
+            <li class="reference"><span class="ref-num">[7]</span><span class="ref-body">福建省商务厅转引《2025年中国游戏产业报告》（中国音数协游戏工委、伽马数据），2025-12-26。链接：<a href="https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202512/t20251226_7061383.htm" target="_blank" rel="noopener noreferrer">https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202512/t20251226_7061383.htm</a>。</span></li>
+            <li class="reference"><span class="ref-num">[8]</span><span class="ref-body">新浪财经：《2025年国内游戏市场实际销售收入3507.89亿元，用户规模6.83亿》，2025-12-19。链接：<a href="https://finance.sina.com.cn/roll/2025-12-19/doc-inhcipum2338201.shtml" target="_blank" rel="noopener noreferrer">https://finance.sina.com.cn/roll/2025-12-19/doc-inhcipum2338201.shtml</a>。</span></li>
+            <li class="reference"><span class="ref-num">[9]</span><span class="ref-body">财新：《上半年中国游戏收入放缓手游出海收入增速创近五年新高》，2026-07-30。链接：<a href="https://www.caixin.com/2026-07-30/102469501.html" target="_blank" rel="noopener noreferrer">https://www.caixin.com/2026-07-30/102469501.html</a>。</span></li>
+            <li class="reference"><span class="ref-num">[10]</span><span class="ref-body">蓝鲸新闻：《2025中国游戏产业报告：市场收入超3500亿元，主机游戏增速迅猛》，2025-12-19。链接：<a href="https://finance.eastmoney.com/a/202512193596890238.html" target="_blank" rel="noopener noreferrer">https://finance.eastmoney.com/a/202512193596890238.html</a>。</span></li>
+            <li class="reference"><span class="ref-num">[11]</span><span class="ref-body">The World Data：《GTA 6 Sales Statistics 2026》，2026-11-20。链接：<a href="https://theworlddata.com/gta-6-sales-statistics/" target="_blank" rel="noopener noreferrer">https://theworlddata.com/gta-6-sales-statistics/</a>。</span></li>
+            <li class="reference"><span class="ref-num">[12]</span><span class="ref-body">南方日报：《今年国内游戏市场实际销售收入超3500亿元》，2025-12-20。链接：<a href="https://epaper.nfnews.com/nfdaily/html/202512/20/content_10157305.html" target="_blank" rel="noopener noreferrer">https://epaper.nfnews.com/nfdaily/html/202512/20/content_10157305.html</a>。</span></li>
+            <li class="reference"><span class="ref-num">[13]</span><span class="ref-body">Games Market Global（转载Newzoo报告及分析师评论），2025-09-10。链接：<a href="https://www.gamesmarket.global/newzoo-report-global-gaming-revenue-is-expected-to-reach-dollar1888-billion-in-2025-with-growth-set-to-continue-f4d9c4b86e8410e860dcca74905b3197" target="_blank" rel="noopener noreferrer">https://www.gamesmarket.global/newzoo-report-global-gaming-revenue-is-expected-to-reach-dollar1888-billion-in-2025-with-growth-set-to-continue-f4d9c4b86e8410e860dcca74905b3197</a>。</span></li>
+          </ol>
+          
+        </section>
+        </main><dialog class="toc-dialog" id="toc-dialog" aria-labelledby="toc-dialog-title">
+  <div class="toc-dialog-head">
+    <h2 class="toc-dialog-title" id="toc-dialog-title">目录</h2>
+    <button class="toc-close" type="button" id="toc-close">关闭</button>
+  </div>
+<nav class="report-contents" aria-label="报告目录">
+  <ol class="contents-list">
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-01"><span class="contents-number">一、</span><span class="contents-text">核心判断：从“增量红利”到“存量经营”，全球游戏增长公式正在改写</span></a>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-02"><span class="contents-number">二、</span><span class="contents-text">全球市场总量：不只是回暖，而是总量中枢的完整跃迁</span></a>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-03"><span class="contents-number">三、</span><span class="contents-text">区域结构：中美双核与增长极向新兴市场迁移</span></a>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-04"><span class="contents-number">四、</span><span class="contents-text">中国市场：总量见顶之后的“价值型扩容”</span></a>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-05"><span class="contents-number">五、</span><span class="contents-text">谁在贡献增量：国内基本盘、出海与定价权</span></a>
+      <ol class="contents-sublist">
+        <li class="contents-subitem"><a class="contents-link" href="#section-5-1"><span class="contents-number">5.1</span><span class="contents-text">国内增量：移动仍是绝对主力，小程序提速</span></a></li>
+        <li class="contents-subitem"><a class="contents-link" href="#section-5-2"><span class="contents-number">5.2</span><span class="contents-text">出海：从“可选增量”变为“第二主场”</span></a></li>
+        <li class="contents-subitem"><a class="contents-link" href="#section-5-3"><span class="contents-number">5.3</span><span class="contents-text">头部内容的定价权回归</span></a></li>
+        <li class="contents-subitem"><a class="contents-link" href="#section-5-4"><span class="contents-number">5.4</span><span class="contents-text">国际比较：三种增长范式的分化</span></a></li>
+      </ol>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-06"><span class="contents-number">六、</span><span class="contents-text">政策与技术环境：版号常态化与AI变量</span></a>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-07"><span class="contents-number">七、</span><span class="contents-text">增长测算：ARPU、用户渗透与收入版图</span></a>
+      <ol class="contents-sublist">
+        <li class="contents-subitem"><a class="contents-link" href="#section-7-1"><span class="contents-number">7.1</span><span class="contents-text">付费深度：中国游戏用户ARPU测算</span></a></li>
+        <li class="contents-subitem"><a class="contents-link" href="#section-7-2"><span class="contents-number">7.2</span><span class="contents-text">用户天花板：游戏渗透率测算</span></a></li>
+        <li class="contents-subitem"><a class="contents-link" href="#section-7-3"><span class="contents-number">7.3</span><span class="contents-text">国内外口径对照与收入版图：中国厂商全球规模测算</span></a></li>
+      </ol>
+    </li>
+    <li class="contents-entry contents-entry--chapter">
+      <a class="contents-link" href="#chapter-08"><span class="contents-number">八、</span><span class="contents-text">游戏行业未来发展趋势：存量经营、AI与全球化推动的行业重构</span></a>
+    </li>
+    <li class="contents-entry contents-entry--appendix">
+      <a class="contents-link" href="#appendix"><span class="contents-text">附录：参考来源</span></a>
+    </li>
+  </ol>
+</nav>
+</dialog>
+<script>(() => {
+  const root = document.documentElement;
+  const toolbar = document.querySelector(".reader-toolbar");
+  const tocToggle = document.getElementById("toc-toggle");
+  const tocDialog = document.getElementById("toc-dialog");
+  const tocClose = document.getElementById("toc-close");
+  const saveButton = document.getElementById("save-as");
+  const printButton = document.getElementById("print-report");
+  const sizeButtons = Array.from(document.querySelectorAll(".size-option"));
+
+  // Three reading sizes: small / medium / large.
+  const textSizes = {
+    small: "15px",
+    medium: "16px",
+    large: "18px",
+  };
+
+  function applyTextSize(size) {
+    if (!(size in textSizes)) return;
+    root.style.fontSize = textSizes[size];
+    for (const button of sizeButtons) {
+      const isActive = button.dataset.size === size;
+      button.setAttribute("aria-pressed", String(isActive));
+      button.classList.toggle("is-active", isActive);
+    }
+  }
+
+  for (const button of sizeButtons) {
+    button.addEventListener("click", () => applyTextSize(button.dataset.size));
+  }
+  applyTextSize("medium");
+
+  // Contents dialog.
+  function openContents() {
+    if (tocDialog.open) return;
+    tocToggle.setAttribute("aria-expanded", "true");
+    if (typeof tocDialog.showModal === "function") {
+      tocDialog.showModal();
+    } else {
+      tocDialog.setAttribute("open", "");
+    }
+  }
+
+  function closeContents() {
+    if (typeof tocDialog.close === "function" && tocDialog.open) {
+      tocDialog.close();
+    } else {
+      tocDialog.removeAttribute("open");
+    }
+    tocToggle.setAttribute("aria-expanded", "false");
+  }
+
+  tocToggle.addEventListener("click", openContents);
+  tocClose.addEventListener("click", closeContents);
+  tocDialog.addEventListener("close", () => {
+    if (!tocDialog.open) tocToggle.setAttribute("aria-expanded", "false");
+  });
+  tocDialog.addEventListener("click", (event) => {
+    if (event.target === tocDialog) closeContents();
+  });
+
+  // Explicitly drive every contents link for consistent behaviour in every browser.
+  function goToContentsTarget(link) {
+    const hash = link.getAttribute("href");
+    if (!hash || hash.charAt(0) !== "#") return;
+    const target = document.getElementById(decodeURIComponent(hash.slice(1)));
+    if (!target) return;
+    if (tocDialog.open) closeContents();
+    try {
+      window.history.pushState(null, "", hash);
+    } catch (error) {
+      window.location.hash = hash;
+    }
+    const toolbarHeight = toolbar ? toolbar.getBoundingClientRect().height : 0;
+    const top = target.getBoundingClientRect().top + window.scrollY - toolbarHeight - 28;
+    const previousScrollBehavior = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+    window.scrollTo(0, Math.max(0, top));
+    root.style.scrollBehavior = previousScrollBehavior;
+  }
+
+  for (const link of document.querySelectorAll(".contents-link")) {
+    link.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      goToContentsTarget(link);
+    });
+  }
+
+  // Save a clean, self-contained copy of the report.
+  function serializedReport() {
+    const clone = root.cloneNode(true);
+    clone.removeAttribute("style");
+    clone.querySelectorAll("dialog[open]").forEach((dialog) => dialog.removeAttribute("open"));
+    const clonedToggle = clone.querySelector("#toc-toggle");
+    if (clonedToggle) clonedToggle.setAttribute("aria-expanded", "false");
+    clone.querySelectorAll(".size-option").forEach((button) => {
+      const isMedium = button.dataset.size === "medium";
+      button.setAttribute("aria-pressed", String(isMedium));
+      button.classList.toggle("is-active", isMedium);
+    });
+    return `<!DOCTYPE html>\n${clone.outerHTML}`;
+  }
+
+  saveButton.addEventListener("click", () => {
+    const blob = new Blob([serializedReport()], { type: "text/html;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "gaming-industry-report 1-Global Gaming Industry Macroeconomic Research.html";
+    link.hidden = true;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+
+  printButton.addEventListener("click", () => window.print());
+})();</script></body>
+</html>
